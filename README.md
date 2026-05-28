@@ -2,7 +2,7 @@
 
 > The API execution layer for developers and AI agents.
 
-Instead of installing SDKs and writing boilerplate — you exec integrations.
+Instead of installing SDKs and writing boilerplate   you exec integrations.
 
 ```bash
 npx swytchcode exec stripe.create_payment --demo
@@ -46,12 +46,12 @@ swytchcode exec stripe.create_payment --body '{"amount":5000,"currency":"usd"}'
 
 | File/Folder | What it is |
 |---|---|
-| [PLAYBOOK.md](./PLAYBOOK.md) | Complete CLI guide — setup to production |
+| [PLAYBOOK.md](./PLAYBOOK.md) | Complete CLI guide   setup to production |
 | [examples/github](./examples/github) | GitHub integration examples |
 | [examples/slack](./examples/slack) | Slack integration examples |
 | [examples/stripe](./examples/stripe) | Stripe integration examples |
 | [examples/linear](./examples/linear) | Linear integration examples |
-| [shipit/](./shipit) | Ship It — open source release automation built on Swytchcode |
+| [shipit/](./shipit) | Ship It   open source release automation built on Swytchcode |
 
 ---
 
@@ -99,7 +99,7 @@ swytchcode exec chat.postmessage.chat.postmessage.create \
 
 ## Built in Public
 
-This repo is maintained by [@umeshxkataria](https://x.com/umeshxkataria) — DevRel at Swytchcode.
+This repo is maintained by [@umeshxkataria](https://x.com/umeshxkataria)   DevRel at Swytchcode.
 
 Follow the build journey on Twitter for daily updates, terminal recordings, and everything that breaks along the way.
 

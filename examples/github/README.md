@@ -73,7 +73,7 @@ swytchcode exec repos.repo.get \
 → Your token needs `repo` scope. Regenerate at `github.com/settings/tokens` → Tokens (classic) → check `repo` top-level checkbox.
 
 **404 Not Found**
-→ Check `owner` and `repo` spelling — case sensitive.
+→ Check `owner` and `repo` spelling   case sensitive.
 
 **401 Requires authentication**
 → Run `swytchcode login github` and paste your token.

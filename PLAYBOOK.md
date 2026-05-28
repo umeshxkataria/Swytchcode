@@ -25,7 +25,7 @@
 
 Swytchcode is an execution layer for API integrations.
 
-Instead of your code calling APIs directly — you exec them. Swytchcode handles auth injection, retries, error formatting, and versioning. Your codebase has zero integration logic. Only execution.
+Instead of your code calling APIs directly   you exec them. Swytchcode handles auth injection, retries, error formatting, and versioning. Your codebase has zero integration logic. Only execution.
 
 **Without Swytchcode:**
 ```javascript
@@ -92,7 +92,7 @@ Choose **sandbox** while testing. Switch to **production** when ready to go live
 
 `init` creates:
 - `.swytchcode/` directory
-- `tooling.json` — your allow-list of registered tools
+- `tooling.json`   your allow-list of registered tools
 - Editor rules file (if you selected an editor)
 
 ---
@@ -123,7 +123,7 @@ swytchcode search stripe
 
 ## Fetch and Register Tools
 
-**Step 1 — Fetch the integration bundle:**
+**Step 1   Fetch the integration bundle:**
 ```bash
 swytchcode get github
 swytchcode get slack
@@ -131,19 +131,19 @@ swytchcode get stripe
 swytchcode get linear
 ```
 
-**Step 2 — See what methods are available:**
+**Step 2   See what methods are available:**
 ```bash
 swytchcode list
 ```
 
-**Step 3 — Register the specific tool you need:**
+**Step 3   Register the specific tool you need:**
 ```bash
 swytchcode add method repos.releas.create
 swytchcode add method chat.postmessage.chat.postmessage.create
 swytchcode add method graphql.graphql.create
 ```
 
-**Step 4 — Verify everything is registered:**
+**Step 4   Verify everything is registered:**
 ```bash
 swytchcode list tooling
 ```
@@ -199,7 +199,7 @@ swytchcode info repos.releas.create
 
 ## Login and Credentials
 
-Swytchcode stores credentials in your OS Keychain — never written to disk, never in your .env file.
+Swytchcode stores credentials in your OS Keychain   never written to disk, never in your .env file.
 
 **Login per integration:**
 ```bash
@@ -219,7 +219,7 @@ swytchcode login linear
 **GitHub token setup:**
 1. Go to `github.com/settings/tokens`
 2. Click **Tokens (classic)** → Generate new token
-3. Select `repo` scope (full — top level checkbox)
+3. Select `repo` scope (full   top level checkbox)
 4. Copy and paste when prompted
 
 **Slack token setup:**
@@ -255,7 +255,7 @@ swytchcode exec shipit.release \
 
 ## AI Agents and MCP
 
-Swytchcode exposes all integrations as MCP tools — giving your AI agent access to 2000+ APIs instantly.
+Swytchcode exposes all integrations as MCP tools   giving your AI agent access to 2000+ APIs instantly.
 
 **Setup for Cursor:**
 ```bash
@@ -270,9 +270,9 @@ swytchcode init --editor=claude
 This writes the MCP config automatically. No restart required.
 
 **MCP tools available to your agent:**
-- `swytchcode_discover` — find integrations by intent
-- `swytchcode_info` — get input schema for a tool
-- `swytchcode_exec` — execute any registered tool
+- `swytchcode_discover`   find integrations by intent
+- `swytchcode_info`   get input schema for a tool
+- `swytchcode_exec`   execute any registered tool
 
 **Manual MCP server (HTTP):**
 ```
@@ -283,7 +283,7 @@ localhost:5476/sse
 
 ## Runtime Libraries
 
-Use Swytchcode in your application code — not just the terminal.
+Use Swytchcode in your application code   not just the terminal.
 
 **Node.js:**
 ```bash
@@ -368,7 +368,7 @@ swytchcode search <similar_name>
 
 **Demo mode only shows Stripe**
 ```bash
-# Normal — demo mode only supports stripe
+# Normal   demo mode only supports stripe
 # Use --dry-run to preview without credentials
 swytchcode exec <canonical_id> --dry-run
 ```
